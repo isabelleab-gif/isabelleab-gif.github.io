@@ -3,29 +3,22 @@ While Handshake already has a massive FAQ for technical troubleshooting, this gu
 
 This guide focuses on Virginia Tech students, since the way each university uses Handshake may be different. Compared to LinkedIn, Handshake specifically aims to aid college students and recent graduates by highlighting opportunities tailored towards those with less professional experience. Additionally, Virginia Tech's alumni network ranks as one of the best, so Handshake provides a great space to connect with those alumni for career networking.
 
-
-
 ---
 ---
 # Table of Contents
 [TOC]
-
 
 ---
 ---
 
 #### Why use Handshake? -- Handshake vs LinkedIn
 
-
 | Handshake | LinkedIn |
 | :--- | :--- |
 | • Early career development <br> • Finding first job/internship <br> • Campus career events | • Long-term networking <br> • Career advancement <br> • Industry knowledge sharing |
 
-
 #### Virginia Tech's Alumni Network
 Given the strength of Virginia Tech's alumni network, Handshake is especially valuable. Handshake offers many features that utilize your connections with Virginia Tech students and alumni to explore job opportunities. In your job search, do not underestimate the power of weak ties. Any small connection can make a candidate stand out.
-
-
 
 ---
 ---
@@ -81,11 +74,6 @@ In order to create a Job alert, flip the toggle in the blue box that pops up aft
 You can manage Job alerts in the “Notification preferences” tab of the drop down menu that appears when you click on your profile icon in the top right of your screen.
 
 
-
-
-
-
-
 ## Campus Opportunities
 A great feature included in your access to Handshake is the ability to find opportunities within Virginia Tech. Virginia Tech's various departments post internship opportunities and part-time jobs during every semester. Below, you'll find an overview of how to access and apply to these opportunities.
 
@@ -114,9 +102,6 @@ To access the part-time job postings:
 1. Navigate to the Handshake menu on the left-hand side of your screen and select "Home."
 2. Once you're taken to your Home dashboard webpage, scroll down to the section titled "On-campus jobs at Virginia Tech" and select that heading. This is the main location where [part-time campus employment opportunities](https://vt.joinhandshake.com/job-search/11680343?jobType=6&page=1&per_page=25) will be posted.
 
-
-
-
 ---
 ---
 # University Events, Career Fairs, and Workshops
@@ -125,10 +110,10 @@ Virginia Tech hosts a variety of career-related events for students throughout t
 Handshake organizes these events into four main categories: 
 
 ### Career Fairs at Your School
-Virginia Tech departments host career fairs each semester, giving students the chance to meet recruiters and learn about potential job opportunites. 
+Virginia Tech departments host career fairs each semester, giving students the chance to meet recruiters and learn about potential job opportunities.
 
 ### Career Center Employer Events
-Employer events allow students to interact directly with employees from specific companies through information sessions and company presentations. Students can learn more about organzations, company culture, and available career opportunities. 
+Employer events allow students to interact directly with employees from specific companies through information sessions and company presentations. Students can learn more about organizations, company culture, and available career opportunities. 
 
 ### Career Center Guidance Events
 Career center guidance events focus on professional development and career preparation. These events usually feature resume and interview workshops, and career-planning sessions hosted by Virginia Tech's Center for Career and Professional Development. 
@@ -145,8 +130,6 @@ To explore and register for events:
 5. If the event interests you, select the "Register" button to complete your registration. 
 
 You can revisit the Events page to review the events you've registered for and keep track of upcoming opportunities. 
-
-
 
 ## Professional Development Meetings
 Through Handshake you can schedule a variety of appointments with the Virginia Tech Career and Professional Development Office. You can make [career advising appointments](https://app.joinhandshake.com/stu/appointments), book a session at the [iris photobooth](https://app.joinhandshake.com/stu/appointments/new/type) for a professional headshot, and schedule an appointment with the [Career Outfitters Closet](https://app.joinhandshake.com/stu/appointments/new/type).
@@ -193,16 +176,11 @@ and login using your VT PID information.
 
 > ![Virginia Tech Login page](https://hackmd.io/_uploads/SJgXyEFaGe.png)
 
-
-
-
 ## Profile Visibility
 
 When logging in for the first time, Handshake will prompt you to set your profile visibility in the privacy settings:
 
 > ![Privacy settings screenshot, options explained in the following text.](https://hackmd.io/_uploads/r1jmyEKpMl.png)
-
-
 
 How you set your profile visibility depends on your goals for Handshake:
 
@@ -219,9 +197,6 @@ How you set your profile visibility depends on your goals for Handshake:
 - **Private**
     
     By setting your profile to “Private,” employers can only see your profile when you apply for a job.
-
-
-
 
 ## Career Interests
 
@@ -242,16 +217,10 @@ If you fill out this page, Handshake can recommend more personalized results, su
 
 > ![Career interests page screenshot.](https://hackmd.io/_uploads/ByyFJ4FaMe.png)
 
-
-
-
-
-
 ## Profile Creation — Build Your Profile
 
 <div style="column-count: 2; column-gap: 20px;">
 
-    
 >   
 You can find the “Profile” page by clicking on your profile icon in the top right of the Handshake window.
 
@@ -268,16 +237,11 @@ Handshake automatically provides some information such as:
 
 </div>
 
-
 > ![Example profile.](https://hackmd.io/_uploads/HkSoJEtazg.png)
 
 The pencil icon button (shown below) allows you to edit that section of your profile.
 
 > ![Edit summary button.](https://hackmd.io/_uploads/BJKh1EFafg.png)
-
-
-
-
 
 #### The Education section
 
@@ -285,16 +249,9 @@ Your college, education level, majors, and minors can only be <u>temporarily</u>
 
 The rest of the information in the “Education” section can be edited like normal.
 
-
-
-
-
 #### Profile Photo
 
 Employers who meet you in person, such as at a career fair, can more easily identify and remember you if you use a profile photo.
-
-
-
 
 ## Documents — Upload a Resume
 
@@ -315,13 +272,9 @@ Using the Documents page, you can upload:
 
 </div>
 
-
-
 You can modify the visibility of each document by clicking on the document's name. Only employers can see your documents. It won’t be visible to other students. We recommend you make your resume visible, but not your cover letters. Cover letters should be tailored to the job you apply for.
 
 > ![Documents page screenshot that circles the name of the document.](https://hackmd.io/_uploads/H1nUgEYTMl.png)
-
-
 
 ### Autofill from resume
 
@@ -332,7 +285,6 @@ Handshake can automatically fill your profile information using your resume.
 Here, you can upload a new resume, or choose one that you have already uploaded to Handshake.
 
 > ![Resume selection and Continue button](https://hackmd.io/_uploads/BJSaxEFaGl.png)
-
 
 After pressing “Continue”, Handshake will prompt you to look over the changes, because this feature can make mistakes.
 
@@ -347,7 +299,6 @@ You can edit some personal information on your profile by clicking the “Edit�
 Notably, you can set your location, which allows employers who are hiring locally to find you.
 
 > ![Edit button shown under the profile personal information (such as name, school, and major).](https://hackmd.io/_uploads/B1uNszc6ze.png)
-
 
 > ![Screenshot example of the edit profile page.](https://hackmd.io/_uploads/r1SBjfcpMg.png)
 
@@ -371,10 +322,6 @@ The more you fill out this section, the more Handshake can work for you.
 ## Skills
 
 In this section, you can list your relevant skills. Instead of putting anything and everything in this section, list the technical skills that employers might be searching for.
-
-
-
-
 
 <div style="background-color: #F1F3F4; border-left: 5px solid #5F6368; padding: 15px; margin: 10px 0; border-radius: 4px; color: #202124;">
   <strong>Note:</strong> Job listings tend to list the skills they seek in an employee, so you can find exactly what skills to learn and list here by looking at the job listings for the positions you are most interested in.
