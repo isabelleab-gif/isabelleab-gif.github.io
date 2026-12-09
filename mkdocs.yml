@@ -8,10 +8,10 @@ theme:
 
 nav:
   - Home: index.md
-  - "The Internship & Job Search": The-Internship-&-Job-Search.md
-  - "Campus Opportunities": Campus-Opportunities.md
-  - "University Events, Career Fairs, and Workshops": University-Events__Career-Fairs__Workshops.md
-  - "Account and Profile Setup": Account-and-Profile-Setup.md
+  - "The Internship & Job Search": internships-and-job-search.md
+  - "Campus Opportunities": campus-opportunities.md
+  - "University Events, Career Fairs, and Workshops": university-events-and-workshops.md
+  - "Account and Profile Setup": account-and-profile-setup.md
   - "More Resources": More-Resources.md
 
 extra_css:
